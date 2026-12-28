@@ -1,4 +1,4 @@
-# -OpenGL-GeoTerrain-3D-DEM-LiDAR-Explorer
+# OpenGL-GeoTerrain-3D-DEM-LiDAR-Explorer
 
 # GeoTerrain 3D — DEM & LiDAR Explorer
 

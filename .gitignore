@@ -1,0 +1,36 @@
+﻿# Code::Blocks
+*.layout
+*.depend
+*.workspace
+
+# Compiler outputs
+*.o
+*.obj
+*.a
+*.lib
+*.pdb
+*.ilk
+
+# Build directories
+source_code/bin/
+source_code/obj/
+source_code/Debug/
+source_code/Release/
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+*~
+
+# Operating system
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE
+.vs/
+.idea/
+
+# Archives
+*.zip

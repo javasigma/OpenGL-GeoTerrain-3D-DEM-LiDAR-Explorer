@@ -2,7 +2,6 @@
 
 # GeoTerrain 3D — DEM & LiDAR Explorer
 
-**University Computer Graphics Final Project**
 
 ## Overview
 
